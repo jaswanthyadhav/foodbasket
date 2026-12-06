@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Clear Sky Professional Palette */
+  --color-skybrand-50: #f0f9ff;
+  --color-skybrand-100: #e0f2fe;
+  --color-skybrand-200: #bae6fd;
+  --color-skybrand-300: #7dd3fc;
+  --color-skybrand-400: #38bdf8;
+  --color-skybrand-500: #0ea5e9;
+  --color-skybrand-600: #0284c7;
+  --color-skybrand-700: #0369a1;
+  --color-skybrand-800: #075985;
+
+  /* Complementary Warm Coral-Amber (Offers, Savings & Ratings) */
+  --color-citrus-50: #fff7ed;
+  --color-citrus-100: #ffedd5;
+  --color-citrus-200: #fed7aa;
+  --color-citrus-500: #f97316;
+  --color-citrus-600: #ea580c;
+  --color-citrus-700: #c2410c;
+
+  /* Airy Sky-Tinted Neutrals & Executive Navy Ink (60-30-10) */
+  --color-canvas: #ffffff;
+  --color-surface: #f4f8fc;
+  --color-border-hairline: #dce7f3;
+  --color-ink: #0c1e35;
+  --color-ink-secondary: #425466;
+  --color-ink-muted: #64748b;
+  --color-navy-footer: #0b1f3a;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

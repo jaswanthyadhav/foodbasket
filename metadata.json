@@ -1,0 +1,6 @@
+{
+  "name": "Food Basket – Puttur Online Supermarket",
+  "description": "Fresh Choices. Everyday Convenience. Shop groceries online from Food Basket on Kapu Street, Puttur, Andhra Pradesh with live order tracking, smart shopping lists, and store pickup or delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
